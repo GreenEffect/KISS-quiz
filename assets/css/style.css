@@ -1,0 +1,15 @@
+ul.no-puce{
+	list-style: none;
+	font-size: 25px;
+	line-height: 150%;
+}
+
+ul.no-puce input{
+	margin-right: 10px;
+}
+
+ul.no-puce label{
+	cursor: pointer;
+}
+
+code{background-color: grey;font-size: 25px;}
