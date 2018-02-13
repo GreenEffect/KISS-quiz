@@ -24,4 +24,4 @@ Icons made by [Freepik](http://www.freepik.com), licensed by [CC 3.0 BY](http://
 
 ## Auteur
 
-[A simple gardener developper (https://www.green-effect.fr/) :) with a little free time and no pretension - contact_at_green-effect.fr
+[A simple gardener developper](https://www.green-effect.fr/) :) with a little free time and no pretension - contact_at_green-effect.fr
