@@ -49,7 +49,7 @@
 		),
 		3	=>	array(
 			'question'		=> '<h4>Que va afficher le code suivant ?</h4><pre><code>&lt;?php
-	echo uppercase("Toto");
+	echo strtoupper("Toto");
 ?&gt;</code></pre>',
 			'propositions' 	=> array(
 				'toto',
