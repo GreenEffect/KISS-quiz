@@ -20,6 +20,8 @@ If you want to change the global theme, you can modify the style sheet called li
 
 Apart from the different licenses specific to the tools used, the rest of the code is licensed [Creative Commons BY-NC-SA 4.0](http://creativecommons.org/licenses/by-nc-sa/4.0/)
 
+Icons made by [Freepik](http://www.freepik.com), licensed by [CC 3.0 BY](http://creativecommons.org/licenses/by/3.0/).
+
 ## Auteur
 
 [A simple gardener developper (https://www.green-effect.fr/) :) with a little free time and no pretension - contact_at_green-effect.fr
