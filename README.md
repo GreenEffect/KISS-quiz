@@ -22,6 +22,6 @@ Apart from the different licenses specific to the tools used, the rest of the co
 
 Icons made by [Freepik](http://www.freepik.com), licensed by [CC 3.0 BY](http://creativecommons.org/licenses/by/3.0/).
 
-## Auteur
+## Auteur
 
 [A simple gardener developper (https://www.green-effect.fr/) :) with a little free time and no pretension - contact_at_green-effect.fr
