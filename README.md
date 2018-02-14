@@ -5,6 +5,9 @@ A stupid and simple quiz with [reveal.js](https://github.com/hakimel/reveal.js/)
 
 Simply editable questions. Dynamic loading, questions by questions, with AJAX.
 
+## Démo ?
+Yep, **[here](http://demo.green-effect.fr/KISS-quiz/)**
+
 ## Installation and personalization
 - ```git clone``` this repository
 - open file ```/inc/inc.banque.php```
